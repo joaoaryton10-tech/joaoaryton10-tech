@@ -45,7 +45,7 @@ Conecte-se comigo!</h3>
 <br/>
 <br/>
 
-<h3 align="left">GitHub Stats</h3>
+<h3 align="left">Estatísticas do GitHub</h3>
 
 <p>
   <img 
